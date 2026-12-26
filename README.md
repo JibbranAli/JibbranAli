@@ -107,11 +107,11 @@ I teach DevOps, cloud and agentic AI live. This session had 174 participants on 
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JibbranAli&theme=github_dark&title_color=FF4D63&text_color=F4F1EC&bg_color=14161C&border_color=14161C&icon_color=FF4D63&chart_color=FF4D63" width="390" alt="GitHub stats for JibbranAli" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JibbranAli&theme=github_dark&title_color=FF4D63&text_color=F4F1EC&bg_color=14161C&border_color=14161C" width="390" alt="Top languages for JibbranAli" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JibbranAli&theme=github_dark&title_color=5FA0FF&text_color=F5F8FF&bg_color=0D1117&border_color=1B49A8&icon_color=5FA0FF&chart_color=5FA0FF" width="310" alt="GitHub stats for JibbranAli" />
+<img src="https://streak-stats.demolab.com?user=JibbranAli&background=0D1117&border=1B49A8&stroke=1B49A8&ring=2F7BFF&fire=5FA0FF&currStreakLabel=5FA0FF&currStreakNum=F5F8FF&sideNums=F5F8FF&sideLabels=C9D6EA&dates=8B9BB5" width="450" alt="Contribution streak for JibbranAli" />
 
 <br /><br />
 
-<a href="mailto:jibbranali1997@gmail.com"><img src="assets/lets-build.jpg" width="100%" alt="Let's build what's next. Jibbran with a hall full of students giving a thumbs up. Click to email." /></a>
+<a href="mailto:jibbranali1997@gmail.com"><img src="assets/lets-build.webp" width="100%" alt="Let's build what's next. A newspaper cut-out of Jibbran with a hall full of students giving a thumbs up. Click to email." /></a>
 
 </div>
